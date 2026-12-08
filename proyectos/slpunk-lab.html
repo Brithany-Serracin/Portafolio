@@ -35,19 +35,19 @@
 </nav>
 
 <main class="wrap">
-  <div class="breadcrumb">~/projects/<span style="color:var(--cerulean-bright)">[nombre-proyecto]</span> $ cat README</div>
+  <div class="breadcrumb">~/projects/<span style="color:var(--cerulean-bright)">[Analyzing logs on Splunk]</span> $ cat README</div>
 
   <!-- ENCABEZADO -->
   <header class="panel project-hero reveal">
     <div class="panel-head"><span>PROJECT_0X // CASE FILE</span><span class="win-ctrl">— ▢ ✕</span></div>
     <div class="panel-body">
-      <span class="label">[Herramienta] · [Área]</span>
+      <span class="label">[VirtualBox-Splunk] · [SOC]</span>
       <h1>[Título del<br />proyecto]</h1>
-      <p class="lead" lang="en">[Overview in English: what you built and why.]</p>
+      <p class="lead" lang="en">[Splunk allows us to search and establish relationships between the evidence provided by the logs stored in, for example, Cloudflare. This process allows us not only to understand what the user tried or did, but also how they carried out those actions. At the same time, this information makes it easier to evaluate how  effectively  the security controls worked and identify any vulnerabilities that need to be fixed.]</p>
       <p class="lead" lang="es">[Resumen en español: qué hiciste y para qué.]</p>
     </div>
     <div class="meta-row" style="border-top:1px solid var(--line-strong)">
-      <div><span class="label"><span lang="en">Tool</span><span lang="es">Herramienta</span></span><div class="v">[Wireshark / Packet Tracer / …]</div></div>
+      <div><span class="label"><span lang="en">Tool</span><span lang="es">Herramienta</span></span><div class="v">[VirtualBox / Slpunk/ …]</div></div>
       <div><span class="label"><span lang="en">Scope</span><span lang="es">Alcance</span></span><div class="v">[Lab / Real / Académico]</div></div>
       <div><span class="label"><span lang="en">Date</span><span lang="es">Fecha</span></span><div class="v">[2026]</div></div>
     </div>
@@ -68,8 +68,8 @@
       <div class="panel-head"><span>stack.conf</span><span class="win-ctrl">///</span></div>
       <div class="panel-body">
         <ul class="check-list">
-          <li>[Tecnología 1]</li>
-          <li>[Tecnología 2]</li>
+          <li>[VirtualBox]</li>
+          <li>[Ubuntu]</li>
         </ul>
       </div>
     </div>
@@ -88,14 +88,14 @@
     <article class="panel log reveal">
       <div class="panel-head"><span>CASE_01 // [Tema]</span><span class="win-ctrl">— ▢ ✕</span></div>
       <div class="col">
-        <div class="cell"><h4>Challenge</h4><p lang="en">[…]</p><p lang="es">[…]</p></div>
-        <div class="cell"><h4>Root cause</h4><p lang="en">[…]</p><p lang="es">[…]</p></div>
+        <div class="cell"><h4>Challenge</h4><p lang="en">[Need to audit HTTP traffic, isolate blocked/challenged requests, rank top source IPs, and visualize anomalies in dashboards rather than reading raw JSON logs manually. ]</p><p lang="es">[Analizar logs JSON del WAF de Cloudflare en Splunk sobre Linux para filtrar tráfico bloqueado o con reto, identificar IPs con mayor actividad y construir tablas y paneles claros.]</p></div>
+        <div class="cell"><h4>Root cause</h4><p lang="en">[Raw JSON logs lack quick aggregation and tabular comparison across fields (ClientIP, URI, UserAgent, WAFAction), making patterns and control gaps harder to spot at a glance.]</p><p lang="es">[Los registros JSON sin procesar dificultan correlacionar campos (ClientIP, Method, URI, Status, UserAgent, WAFAction) y evaluar la eficacia del WAF en grandes volúmenes de tráfico.]</p></div>
         <!-- <div class="cell"><img src="../assets/projects/[nombre-proyecto]/captura.jpg" alt="" /></div> -->
       </div>
       <div class="col">
         <div class="cell">
-          <h4>Solution implemented</h4>
-          <p lang="en">[…]</p><p lang="es">[…]</p>
+          <h4>Highlight</h4>
+          <p lang="en">[Attackers attempted to traverse directories to sensitive system files or inject scripts/SQL queries through inputs, highlighting weaknesses that require input validation and hardening.]</p><p lang="es">[Se observaron intentos de escalar directorios hacia archivos sensibles o inyectar scripts y sentencias SQL en entradas, evidenciando puntos críticos a reforzar y validar.]</p>
 <pre class="cli"><span class="p">Router(config)#</span> [comando]</pre>
         </div>
         <div class="cell"><h4>Highlights</h4><p lang="en">[…]</p><p lang="es">[…]</p></div>
