@@ -13,7 +13,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>[Analyzing logs on Splunk] — Brithany Serracín</title>
+  <title>Analyzing logs on Splunk — Brithany Serracín</title>
   <meta name="description" content="[Descripción corta del proyecto]" />
   <meta name="robots" content="noindex" /> <!-- BORRA esta línea en tu copia -->
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml" />
@@ -35,21 +35,21 @@
 </nav>
 
 <main class="wrap">
-  <div class="breadcrumb">~/projects/<span style="color:var(--cerulean-bright)">[Analyzing logs on Splunk]</span> $ cat README</div>
+  <div class="breadcrumb">~/projects/<span style="color:var(--cerulean-bright)">Analyzing logs on Splunk</span></div>
 
   <!-- ENCABEZADO -->
   <header class="panel project-hero reveal">
     <div class="panel-head"><span>PROJECT_0X // CASE FILE</span><span class="win-ctrl">— ▢ ✕</span></div>
     <div class="panel-body">
-      <span class="label">[VirtualBox-Splunk] · [SOC]</span>
-      <h1>[Título del<br />proyecto]</h1>
+      <span class="label">VirtualBox-Splunk · SOC</span>
+      <h1>[Analyzing logs on Splunk</h1>
       <p class="lead" lang="en">[Splunk allows us to search and establish relationships between the evidence provided by the logs stored in, for example, Cloudflare. This process allows us not only to understand what the user tried or did, but also how they carried out those actions. At the same time, this information makes it easier to evaluate how  effectively  the security controls worked and identify any vulnerabilities that need to be fixed.]</p>
       <p class="lead" lang="es">[Resumen en español: qué hiciste y para qué.]</p>
     </div>
     <div class="meta-row" style="border-top:1px solid var(--line-strong)">
-      <div><span class="label"><span lang="en">Tool</span><span lang="es">Herramienta</span></span><div class="v">[VirtualBox / Slpunk/ …]</div></div>
-      <div><span class="label"><span lang="en">Scope</span><span lang="es">Alcance</span></span><div class="v">[Lab / Real / Académico]</div></div>
-      <div><span class="label"><span lang="en">Date</span><span lang="es">Fecha</span></span><div class="v">[2026]</div></div>
+      <div><span class="label"><span lang="en">Tool</span><span lang="es">Herramienta</span></span><div class="v">VirtualBox / Slpunk/ …</div></div>
+      <div><span class="label"><span lang="en">Scope</span><span lang="es">Alcance</span></span><div class="v">Lab / Real / Académico</div></div>
+      <div><span class="label"><span lang="en">Date</span><span lang="es">Fecha</span></span><div class="v">2026</div></div>
     </div>
   </header>
 
@@ -68,37 +68,37 @@
       <div class="panel-head"><span>stack.conf</span><span class="win-ctrl">///</span></div>
       <div class="panel-body">
         <ul class="check-list">
-          <li>[VirtualBox]</li>
-          <li>[Ubuntu]</li>
+          <li>VirtualBox</li>
+          <li>Ubuntu</li>
         </ul>
       </div>
     </div>
     <div class="panel reveal">
-      <div class="panel-head"><span>objectives.txt</span><span class="win-ctrl">///</span></div>
+      <div class="panel-head"><span>objectives</span><span class="win-ctrl">///</span></div>
       <div class="panel-body">
-        <ul class="check-list" lang="en"><li>[Objective 1]</li><li>[Objective 2]</li></ul>
-        <ul class="check-list" lang="es"><li>[Objetivo 1]</li><li>[Objetivo 2]</li></ul>
+        <ul class="check-list" lang="en"><li>Analyze and detect threats or anomalies in Cloudflare logs using Splunk on Linux</li><li>Evaluate security control effectiveness and visualize findings through dashboards</li></ul>
+        <ul class="check-list" lang="es"><li>Analizar y detectar amenazas o anomalías en los registros de Cloudflare usando Splunk en Linux</li><li>Evaluar la eficacia de los controles de seguridad y visualizar los hallazgos en dashboards</li></ul>
       </div>
     </div>
   </section>
 
   <!-- TROUBLESHOOTING / HALLAZGOS — copia el <article> completo por cada caso -->
   <section class="content-block" style="padding:0">
-    <h2 style="margin-top:40px">Troubleshooting Log</h2>
+    <h2 style="margin-top:40px">THREAT ANALYSIS LOG</h2>
     <article class="panel log reveal">
-      <div class="panel-head"><span>CASE_01 // [Tema]</span><span class="win-ctrl">— ▢ ✕</span></div>
+      <div class="panel-head"><span>CASE_01 // SPLUNK SIEM ANALYSIS</span><span class="win-ctrl">— ▢ ✕</span></div>
       <div class="col">
-        <div class="cell"><h4>Challenge</h4><p lang="en">[Need to audit HTTP traffic, isolate blocked/challenged requests, rank top source IPs, and visualize anomalies in dashboards rather than reading raw JSON logs manually. ]</p><p lang="es">[Analizar logs JSON del WAF de Cloudflare en Splunk sobre Linux para filtrar tráfico bloqueado o con reto, identificar IPs con mayor actividad y construir tablas y paneles claros.]</p></div>
-        <div class="cell"><h4>Root cause</h4><p lang="en">[Raw JSON logs lack quick aggregation and tabular comparison across fields (ClientIP, URI, UserAgent, WAFAction), making patterns and control gaps harder to spot at a glance.]</p><p lang="es">[Los registros JSON sin procesar dificultan correlacionar campos (ClientIP, Method, URI, Status, UserAgent, WAFAction) y evaluar la eficacia del WAF en grandes volúmenes de tráfico.]</p></div>
+        <div class="cell"><h4>OBJECTIVE</h4><p lang="en">Audit raw Cloudflare WAF JSON logs in Splunk on Linux to isolate Block, Challenge, and Log actions, identify high-activity source IPs, and spot web attack anomalies without manually parsing raw files.</p><p lang="es">[Analizar logs JSON del WAF de Cloudflare en Splunk sobre Linux para filtrar tráfico bloqueado o con reto, identificar IPs con mayor actividad y construir tablas y paneles claros.]</p></div>
+        <div class="cell"><h4>THREAT FINDINGS</h4><p lang="en">Tabular correlation across ClientIP, Method, URI, UserAgent, and WAFAction exposed three distinct web attack patterns: Path Traversal (../ targeting /etc/shadow), Cross-Site Scripting (XSS) payloads, and SQL Injection attempts through application inputs.</p><p lang="es">[Los registros JSON sin procesar dificultan correlacionar campos (ClientIP, Method, URI, Status, UserAgent, WAFAction) y evaluar la eficacia del WAF en grandes volúmenes de tráfico.]</p></div>
         <!-- <div class="cell"><img src="../assets/projects/[nombre-proyecto]/captura.jpg" alt="" /></div> -->
       </div>
       <div class="col">
         <div class="cell">
-          <h4>Highlight</h4>
-          <p lang="en">[Attackers attempted to traverse directories to sensitive system files or inject scripts/SQL queries through inputs, highlighting weaknesses that require input validation and hardening.]</p><p lang="es">[Se observaron intentos de escalar directorios hacia archivos sensibles o inyectar scripts y sentencias SQL en entradas, evidenciando puntos críticos a reforzar y validar.]</p>
-<pre class="cli"><span class="p">Router(config)#</span> [comando]</pre>
+          <h4>INVESTIGATION WORKFLOW</h4>
+          <p lang="en">Ingested JSON logs into dedicated folders in Splunk's Search & Reporting app, aggregated WAF actions with stats count, and filtered anomalies into structured tables and named dashboards for rapid triage.</p><p lang="es">[Se observaron intentos de escalar directorios hacia archivos sensibles o inyectar scripts y sentencias SQL en entradas, evidenciando puntos críticos a reforzar y validar.]</p>
+<pre class="cli"><span class="p">WAFAction="Block"</span>table ClientIP Method URI Status UserAgent WAFAction</pre>
         </div>
-        <div class="cell"><h4>Highlights</h4><p lang="en">[…]</p><p lang="es">[…]</p></div>
+        <div class="cell"><h4>TAKEAWAYS</h4><p lang="en">Mapped both attacker intent and execution methods, verified how effectively Cloudflare WAF controls blocked or challenged malicious traffic, and documented vulnerable input paths requiring validation and hardening.</p><p lang="es">[…]</p></div>
       </div>
     </article>
   </section>
